@@ -1,4 +1,4 @@
-# Ads Service (aiohttp)
+# Ads Service (aiohttp) Ponkratov_AA
 
 REST API для сайта объявлений на **aiohttp + aiosqlite + Pydantic v2**.
 
